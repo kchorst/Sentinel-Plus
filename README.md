@@ -1,5 +1,9 @@
 # Sentinel+ v2.2.4 Beta
 
+- **Problem:** Sensitive information can be included accidentally in messages to cloud AI sites.
+- **Architecture:** A Manifest V3 browser extension screens input locally and applies configurable warnings or review gates.
+- **Verified scope:** The [default configuration](config.js) defines 13 detection rules; matching is not a guarantee of complete protection.
+
 **Screen before you send.** Sentinel+ screens messages on supported cloud AI chat sites for personal, credential, and confidential information before the message leaves the browser.
 
 This beta package contains **Sentinel+ only**. LLM Tester is intentionally not included in this build.
